@@ -1,0 +1,3 @@
+Victus120 recovery profile. The folder name stays the same. The active graphics configuration uses the previous 72 Hz virtual display and PrimeBridge revision 4. USB and radio settings remain from R5.
+Use F9, Boot from EFI File, 1401, Victus120, OpenCore.efi, MackintoshHD. Keep external displays disconnected for this test. After login run Check Radio.command.
+If boot fails, choose a known working EFI. Before-R5.zip holds prior files. Failed-120-archive.zip is for diagnosis only. Do not install it.
