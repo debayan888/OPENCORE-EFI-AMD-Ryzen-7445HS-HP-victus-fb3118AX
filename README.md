@@ -30,6 +30,10 @@ references. It is documentation only, not a validated installation recipe.
 
 ## Repository status
 
-This repository contains documentation and the license, but no EFI folder,
-OpenCore configuration, kexts, or macOS installer. No working boot
-configuration or hardware validation is being claimed.
+This repository contains documentation and the license, and EFI folders and boot
+status is confirmed to boot here on HP Victus fb3118ax AMD RYZEN 7445HS with Laptop RTX 4050.
+
+## Author
+
+Debayan Mitra
+debayan.mitra999@gmail.com
