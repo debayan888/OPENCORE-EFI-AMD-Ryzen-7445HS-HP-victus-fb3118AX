@@ -24,9 +24,12 @@ or that either GPU/display path is verified. PrimeBridge and NullMoth are
 third-party projects; review their documentation, licenses, compatibility
 notes, and risks before attempting to use them.
 
+See the [Sequoia boot and graphics research guide](docs/BOOTING.md) for a
+staged checklist, upstream OpenCore/driver prerequisites, recovery notes, and
+references. It is documentation only, not a validated installation recipe.
+
 ## Repository status
 
-This repository currently contains only this README and the license. It does
-not yet include an EFI folder, OpenCore configuration, kexts, or installation
-instructions. No working boot configuration or hardware validation is being
-claimed.
+This repository contains documentation and the license, but no EFI folder,
+OpenCore configuration, kexts, or macOS installer. No working boot
+configuration or hardware validation is being claimed.
